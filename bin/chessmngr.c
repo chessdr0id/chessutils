@@ -10,7 +10,7 @@
 #include <sys/reboot.h>
 #include <sys/system_properties.h>
 
-#define CHESSINFO "/data/chessdr0id/info.env"
+#define CHESSINFO "/system/chessdr0id/info.env"
 #define MAX_LINE 512
 #define MAX_VALUE 128
 
